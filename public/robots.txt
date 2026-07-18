@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://esmael-mohsen.github.io/Ismael-Mohsen/sitemap.xml
